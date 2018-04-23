@@ -12,3 +12,7 @@ https://github.com/evandana/pmc-auction
 
 - Fully functional 
 - Contains most advanced features we may want to use here
+
+## React/Redux References
+
+- React/Redux/ES6 Interactive Primer: https://slides.com/evandana/tech-playground-1/
