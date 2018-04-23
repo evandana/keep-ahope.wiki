@@ -26,8 +26,3 @@ v7 proto : https://ge.invisionapp.com/share/BAARIOATWKE
 
 Not sure why , but it is being wonky .
 
-## Reference Repo
-
-https://github.com/evandana/pmc-auction
-
-- Fully functional and with most advanced features we may want to use
