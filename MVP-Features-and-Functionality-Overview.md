@@ -1,3 +1,8 @@
+## MVP GitHub Tracked Features
+
+- [MVP Milestone](https://github.com/evandana/keep-ahope/milestone/2)
+- [Release 1.0 Milestone](https://github.com/evandana/keep-ahope/milestone/1)
+
 ## MVP Features
 
 - Secured login (Google)
