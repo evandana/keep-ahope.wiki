@@ -6,4 +6,4 @@
 ## Visual Mockups
 
 - [Clickable prototype](https://ge.invisionapp.com/share/BAARIOATWKE) (v7)
-- [PDF](https://trello.com/c/jrKArBYB/44-create-pdf-with-screens-to-share-with-dev) in Trello
+- [PDF](https://trello.com/c/kBAzd3vQ/49-mocks) in Trello
