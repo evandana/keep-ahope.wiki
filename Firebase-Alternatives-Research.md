@@ -5,5 +5,7 @@ Options to consider:
 
 
 Qualifications:
-
+- Under $40/month
+- Encrypts data at rest with BAA
+- Encrypts data in transit with BAA
 
