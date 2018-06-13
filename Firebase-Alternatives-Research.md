@@ -13,6 +13,7 @@ Learning Resources
 
 - Google Cloud
     - [Building Scalable Web Applications with Cloud Datastore](https://cloud.google.com/solutions/building-scalable-web-apps-with-cloud-datastore)
+    - https://cloud.google.com/solutions/images/scalable-web-apps-autoscaling-infrastructure.svg
 - AWS
     - [Managing HIPAA Compliance in AWS](https://www.dashsdk.com/resource/managing-hipaa-in-aws.pdf)
 
