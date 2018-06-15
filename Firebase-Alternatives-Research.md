@@ -25,3 +25,6 @@
 | Feature | Firebase Product | Google Cloud Product | Reference |
 | ------- | ---------------- | -------------------- | --------- |
 | Authentication | Firebase Authentication/OAuth Google Login | Firebase Authentication/OAuth Google Login | [Reference](https://cloud.google.com/appengine/docs/standard/nodejs/authenticating-users) |
+| Hosting | Hosting | ? | []() |
+| Database | Realtime Database | ? | []() |
+| Custom Endpoints | Cloud Functions | ? | []() |
