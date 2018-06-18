@@ -28,3 +28,9 @@
 | Hosting | Hosting | ? | []() |
 | Database | Realtime Database | ? | []() |
 | Custom Endpoints | Cloud Functions | ? | []() |
+
+# Parse / MongoDB  - Google App Engine
+- Source: https://gitlab.com/ahope-helpers/ (because I need to store connection credentials and our github org is public)
+- Frontend: https://web-dot-keep-ahope.appspot.com/
+- Backend: https://keep-ahope.appspot.com/parse
+- MongoDB: ds163870.mlab.com:63870/parse-mongodb
