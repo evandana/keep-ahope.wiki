@@ -33,4 +33,6 @@
 - Source: https://gitlab.com/ahope-helpers/ (because I need to store connection credentials and our github org is public)
 - Frontend: https://web-dot-keep-ahope.appspot.com/
 - Backend: https://keep-ahope.appspot.com/parse
-- MongoDB: ds163870.mlab.com:63870/parse-mongodb
+- MongoDB: 
+    - endpoint: ds163870.mlab.com:63870/parse-mongodb
+    - management console: https://mlab.com/databases/parse-mongodb
