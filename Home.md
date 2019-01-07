@@ -18,3 +18,13 @@
 
 - [Clickable prototype](https://ge.invisionapp.com/share/BAARIOATWKE) (v7)
 - [PDF](https://trello.com/c/kBAzd3vQ/49-mocks) in Trello
+
+## Credits
+
+- Codebase and Design Contributors
+    - [Github Contributors](https://github.com/evandana/keep-ahope/graphs/contributors)
+    - Evan Dana
+    - Jie Lu
+    - Alex Baluha
+    - Kristin M.
+- Jennifer
