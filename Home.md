@@ -2,6 +2,12 @@
 
 - [App Introduction]()
 - Installation Instructions (@JIE to add link)
+- [Feature Suggestions](https://github.com/evandana/keep-ahope/wiki/%22Dream-App%22-Feature-Suggestions)
+
+## Technical Documents
+
+- [Technical Reference Material](https://github.com/evandana/keep-ahope/wiki/Technical-Reference-Material)
+- [QA and Manual Testing](https://github.com/evandana/keep-ahope/wiki/QA-and-Manual-Testing)
 
 ## Status
 
