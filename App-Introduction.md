@@ -34,12 +34,12 @@
         - Persistent profile information updated appropriately (HIV status, drug pref, etc...)
         - Look up event log and details for each log
 - Context: **Reports**
-    - Report KPIs
+    - KPIs
         - All Time: Total contacts, total events
         - Contact count, event count
-        - Syringes given / taken, narcan offered / taken
+        - Syringes given / taken, Narcan offered / taken
         - Country of birth, gender identity, ethnicity, hispanic
-    - Report time periods
+    - Time periods
         - Current / previous week
         - Current / previous year
 
