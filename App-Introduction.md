@@ -20,7 +20,7 @@
 
 ### Secure Login
 
-- Google OAuth login for authentication and authorization
+- Google OAuth login for authentication
 - Designate an Admin User on installation
 - Admin User can then grant permissions to subsequent Google User accounts
 - Unable to access app without permission
