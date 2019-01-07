@@ -11,8 +11,8 @@
 
 ## Status
 
-- Feature Development [GitHub Project](https://github.com/evandana/keep-ahope/projects/2)
-- Non-development and auxiliary work [Trello Board](https://trello.com/b/1bowwB5F/ahope)
+- Features [GitHub Project](https://github.com/evandana/keep-ahope/projects/2)
+- Other [Trello Board](https://trello.com/b/1bowwB5F/ahope)
 
 ## Visual Mockups
 
