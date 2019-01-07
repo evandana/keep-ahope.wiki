@@ -1,8 +1,11 @@
 ## App Introduction and Features
 
 - [App Introduction](https://github.com/evandana/keep-ahope/wiki/App-Introduction)
-- Installation Instructions (@JIE to add link)
 - [Feature Suggestions](https://github.com/evandana/keep-ahope/wiki/%22Dream-App%22-Feature-Suggestions)
+
+## Deploy the App
+
+- Installation Instructions (@JIE to add link)
 
 ## Technical Documents
 
