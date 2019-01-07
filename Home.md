@@ -24,10 +24,10 @@
 
 ## Credits
 
-- Codebase and Design Contributors
-    - [Github Contributors](https://github.com/evandana/keep-ahope/graphs/contributors)
+- [Github Contributors](https://github.com/evandana/keep-ahope/graphs/contributors)
+- Active Developers
     - Evan Dana
     - Jie Lu
     - Alex Baluha
-    - Kristin M.
-- Jennifer
+- Design Contributors
+    - Kristin Morrissey
