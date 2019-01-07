@@ -5,10 +5,11 @@
 - Codebase 1: [Keep-AHOPE](https://github.com/evandana/keep-ahope)
 - Codebase 2: [Keep-AHOPE-GPC](https://github.com/evandana/keep-ahope-gcp)
 - Google Cloud Project
-    - [Set up your own](/#gcp-instructions)
+    - Set up your own (**ADD INSTRUCTIONS LINK**)
     - See our Demo
         - [App](https://keep-ahope.appspot.com/)
         - [Data Dashboard](https://keep-ahope.appspot.com/dashboard)
+    - Estimated pricing (**ADD LINK**)
 
 ## App Features
 
