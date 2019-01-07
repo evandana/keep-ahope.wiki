@@ -1,3 +1,8 @@
+## App Introduction and Features
+
+- [App Introduction]()
+- Installation Instructions (@JIE to add link)
+
 ## Status
 
 - Feature Development [GitHub Project](https://github.com/evandana/keep-ahope/projects/2)
