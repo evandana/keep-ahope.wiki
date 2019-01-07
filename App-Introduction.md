@@ -35,16 +35,11 @@
         - Look up event log and details for each log
 - Context: **Reports**
     - Report KPIs
-        - Total contacts served (all time)
-        - Total events served (all time)
-        - Contact events
-        - Contacts served
-        - Syringes given / taken
-        - Narcan offered / taken
+        - All Time: Total contacts, total events
+        - Contact count, event count
+        - Syringes given / taken, narcan offered / taken
         - Country of birth, gender identity, ethnicity, hispanic
     - Report time periods
-        - Current week
-        - Previous week
-        - Current year
-        - Previous year
+        - Current / previous week
+        - Current / previous year
 
