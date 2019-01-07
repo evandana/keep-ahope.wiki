@@ -13,34 +13,42 @@
 
 ## App Features
 
-- HIPAA Compliant software stack
-    - https://cloud.google.com/security/compliance/hipaa/
-    - BAA to be signed between GCP representative and App Owner
-- Secure Login
-    - Google OAuth login
-    - Designate an Admin User on installation
-    - Admin User can then grant permissions to subsequent Google User accounts
-    - Unable to access app without permission
-- Mobile-friendly website
-    - Mobile-first design (looks good on a phone)
-    - Semi-offline usage though cached data/page requests (VIA ServiceWorkers)
+### HIPAA Compliant software stack
+
+- https://cloud.google.com/security/compliance/hipaa/
+- BAA to be signed between GCP representative and App Owner
+
+### Secure Login
+
+- Google OAuth login
+- Designate an Admin User on installation
+- Admin User can then grant permissions to subsequent Google User accounts
+- Unable to access app without permission
+
+### Mobile-friendly website
+
+- Mobile-first design (looks good on a phone)
+- Semi-offline usage though cached data/page requests (VIA ServiceWorkers)
 
 ## App Navigation
 
-- Context: **Contact**
-    - Contact search (by UID)
-    - Intake form
-        - Pre-populate form with profile data, when appropriate (HIV status, etc...)
-    - Contact info
-        - Persistent profile information updated appropriately (HIV status, drug pref, etc...)
-        - Look up event log and details for each log
-- Context: **Reports**
-    - KPIs
-        - All Time: Total contacts, total events
-        - Contact count, event count
-        - Syringes given / taken, Narcan offered / taken
-        - Country of birth, gender identity, ethnicity, hispanic
-    - Time periods
-        - Current / previous week
-        - Current / previous year
+### Context: **Contact**
+
+- Contact search (by UID)
+- Intake form
+    - Pre-populate form with profile data, when appropriate (HIV status, etc...)
+- Contact info
+    - Persistent profile information updated appropriately (HIV status, drug pref, etc...)
+    - Look up event log and details for each log
+
+### Context: **Reports**
+
+- KPIs
+    - All Time: Total contacts, total events
+    - Contact count, event count
+    - Syringes given / taken, Narcan offered / taken
+    - Country of birth, gender identity, ethnicity, hispanic
+- Time periods
+    - Current / previous week
+    - Current / previous year
 
