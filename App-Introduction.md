@@ -13,7 +13,7 @@
 
 ## App Features
 
-### HIPAA Compliant software stack
+### HIPAA-Compliant Software Stack
 
 - https://cloud.google.com/security/compliance/hipaa/
 - BAA to be signed between GCP representative and App Owner
