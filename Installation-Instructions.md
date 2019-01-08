@@ -68,7 +68,10 @@
     1. Click Create.  In the window that pops up next, copy the client ID and client secret.
 
 1. Update source files with the settings and credentials we have created so far.  In this step, you are expected to use a GIT client tool to perform cloning, commit, and push.  You also need a text editor to update files.
-    1. Use a GIT tool to clone the keep-ahope-gcp repository to your local directory (Mac/Windows/Linux).
+    1. Use a GIT tool to clone the keep-ahope repository to your local directory (Mac/Windows/Linux).
+    1. Use a text editor to open src/app.js file, and replace "https://keep-ahope.appspot.com" with the URL to your project URL.  It should be in the form of "https://_${Project-ID}_.appspot.com", where _${Project-ID}_ should be replaced with the project ID.
+    1. Commit the changes and push the commit to the github repo.
+    1. Use a GIT tool to clone the keep-ahope-gcp repository to your local directory.
     1. Use a text editor to open cloudbuild.yaml file, and replace "https://github.com/evandana/keep-ahope" with the URL to your keep-ahope repository.  It should be in the form of "https://github.com/_${your_github_user_name}_/keep-ahope", where _${your_github_user_name}_ should be replaced with your github account username.
     1. On the same line, replace "develop" with a proper branch name, such as "master".  If you are not sure, consult a GE volunteer.  Save the file.
     1. Use the text editor to open app.standard.yaml file, on the line "cloud_sql_instances", replace "keep-ahope:us-east1:ahope-postgres-dev" with the cloud SQL instance's "Instance connection name", which is the concatenation of project-id, Cloud SQL region name, and instance ID.  Save and exit.
@@ -79,7 +82,6 @@
         1. DATABASE_CREDENTIALS: this is in the form of "postgres:_${default_user_password}_", where _${default_user_password}_ is the default user password you selected when you created the Cloud SQL instance.
         1. DATABASE_NAME: name of the database created inside Cloud SQL instance.
         1. OAUTH_CLIENT_ID: the OAuth Client ID you created under "APIs and Services".  It should end with "apps.googleusercontent.com".
-		
     1. Commit the changes and push the commit to the github repo.  Now the trigger should start building and deploying the application.
 
 1. Deployment should be ready.  Go to https://_${Project-ID}_.appspot.com to confirm.  At this point, you can see the UI, and if you attempt to log in, you will be directed to go to a Google Sign-in page to sign in.  However, you will not be able to do anything beyond, due to built-in data security rules.  Consult the Administration Guide for accessing an administrative dashboard and grant or modifying user permissions.
