@@ -9,8 +9,6 @@
         1. Sign in and you should reach Google Cloud Platform (GCP) Console.  The URL in the address bar should start with https://console.cloud.google.com.  This is also the URL to visit whenever you need to access your GCP project.
         1. Familiarize yourself with GCP Console, mainly its main menu (expandable by clicking on top-left corner).
 	
-***
-
 1. Fork Github repositories.
 
     1. Go to https://github.com, and ensure you are logged in.
