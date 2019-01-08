@@ -1,7 +1,7 @@
 ## App Introduction and Features
 
 - [App Introduction](https://github.com/evandana/keep-ahope/wiki/App-Introduction)
-- Installation Instructions (@JIE to add link)
+- [Installation Instructions] (https://github.com/evandana/keep-ahope/wiki/Installation-Instructions)
 - [Feature Suggestions](https://github.com/evandana/keep-ahope/wiki/%22Dream-App%22-Feature-Suggestions)
 
 ## Codebase + Google Cloud Project = App
