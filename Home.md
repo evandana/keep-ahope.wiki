@@ -11,6 +11,7 @@
 
 - [Technical Reference Material](https://github.com/evandana/keep-ahope/wiki/Technical-Reference-Material)
 - [QA and Manual Testing](https://github.com/evandana/keep-ahope/wiki/QA-and-Manual-Testing)
+- [Security Testing](https://docs.google.com/document/d/11QjUBAP4_QNweqUAgvTNII-NUAfJxeGYrZdbc-n4tUg/edit?usp=sharing) (Permission required)
 
 ## Status
 
