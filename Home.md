@@ -5,7 +5,7 @@
 
 ## Deploy the App
 
-- Installation Instructions (https://github.com/evandana/keep-ahope/wiki/Install-Instructions)
+- [Installation Instructions](https://github.com/evandana/keep-ahope/wiki/Install-Instructions)
 
 ## Technical Documents
 
