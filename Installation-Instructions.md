@@ -72,7 +72,7 @@
     1. Use a text editor to open src/app.js file, and replace "https://keep-ahope.appspot.com" with the URL to your project URL.  It should be in the form of "https://_${Project-ID}_.appspot.com", where _${Project-ID}_ should be replaced with the project ID.
     1. Commit the changes and push the commit to the github repo.
     1. Use a GIT tool to clone the keep-ahope-gcp repository to your local directory.
-    1. Use a text editor to open cloudbuild.yaml file, and replace "https://github.com/evandana/keep-ahope" with the URL to your keep-ahope repository.  It should be in the form of "https://github.com/_${your_github_user_name}_/keep-ahope", where _${your_github_user_name}_ should be replaced with your github account username.
+    1. Use a text editor to open cloudbuild.yaml file, and replace "https://github.com/evandana/keep-ahope" with the URL to your keep-ahope repository.  It should be in the form of "https://github.com/${your_github_user_name}/keep-ahope", where _${your_github_user_name}_ should be replaced with your github account username.
     1. On the same line, replace "develop" with a proper branch name, such as "master".  If you are not sure, consult a GE volunteer.  Save the file.
     1. Use the text editor to open app.standard.yaml file, on the line "cloud_sql_instances", replace "keep-ahope:us-east1:ahope-postgres-dev" with the cloud SQL instance's "Instance connection name", which is the concatenation of project-id, Cloud SQL region name, and instance ID.  Save and exit.
     1. Use the text editor to open config.yaml file, and update the followings:
