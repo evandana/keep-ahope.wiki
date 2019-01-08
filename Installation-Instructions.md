@@ -82,6 +82,7 @@
         1. DATABASE_CREDENTIALS: this is in the form of "postgres:_${default_user_password}_", where _${default_user_password}_ is the default user password you selected when you created the Cloud SQL instance.
         1. DATABASE_NAME: name of the database created inside Cloud SQL instance.
         1. OAUTH_CLIENT_ID: the OAuth Client ID you created under "APIs and Services".  It should end with "apps.googleusercontent.com".
+        1. DASHBOARD_SETTINGS: Optionally, you can choose a new password for Administrator's Dashboard (also known as Data Dashboard).  You need to hash the password using bcrypt algorithm (this online calculator https://www.dailycred.com/article/bcrypt-calculator may be used, or for the best security find and use an offline calculator), and update the _pass_ field under _users_ with the resultant hash.  This is also how you would regain access to the Administrator's Dashboard if you forget the password.
     1. Commit the changes and push the commit to the github repo.  Now the trigger should start building and deploying the application.
 
 1. Deployment should be ready.  Go to https://_${Project-ID}_.appspot.com to confirm.  At this point, you can see the UI, and if you attempt to log in, you will be directed to go to a Google Sign-in page to sign in.  However, you will not be able to do anything beyond, due to built-in data security rules.  Consult the Administration Guide for accessing an administrative dashboard and granting or modifying user permissions.
