@@ -84,5 +84,5 @@
         1. OAUTH_CLIENT_ID: the OAuth Client ID you created under "APIs and Services".  It should end with "apps.googleusercontent.com".
     1. Commit the changes and push the commit to the github repo.  Now the trigger should start building and deploying the application.
 
-1. Deployment should be ready.  Go to https://_${Project-ID}_.appspot.com to confirm.  At this point, you can see the UI, and if you attempt to log in, you will be directed to go to a Google Sign-in page to sign in.  However, you will not be able to do anything beyond, due to built-in data security rules.  Consult the Administration Guide for accessing an administrative dashboard and grant or modifying user permissions.
+1. Deployment should be ready.  Go to https://_${Project-ID}_.appspot.com to confirm.  At this point, you can see the UI, and if you attempt to log in, you will be directed to go to a Google Sign-in page to sign in.  However, you will not be able to do anything beyond, due to built-in data security rules.  Consult the Administration Guide for accessing an administrative dashboard and granting or modifying user permissions.
 ***
