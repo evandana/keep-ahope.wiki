@@ -6,6 +6,7 @@
     1. Register for Google Cloud Platform Account.
         1. Go to https://cloud.google.com/ 
         1. Use either a Google Gmail account or an email account to sign up for "Google Cloud Platform".
+        1. Get in contact with a GCP representative to sign a BAA
         1. Sign in and you should reach Google Cloud Platform (GCP) Console.  The URL in the address bar should start with https://console.cloud.google.com.  This is also the URL to visit whenever you need to access your GCP project.
         1. Familiarize yourself with GCP Console, mainly its main menu (expandable by clicking on top-left corner).
 	
