@@ -37,7 +37,7 @@
 	
 1. Create CloudSQL Instance and a database
 
-    1. Use Console's main menu to navigate to SQL (under SOTRAGE category)
+    1. Use Console's main menu to navigate to SQL (under STORAGE category)
     1. On the page displayed, Select "Create Instance"
     1. On the next page, Select PostgreSQL
     1. On the next page, choose an Instance ID, a Default user password, and select "us-east1" as Region.  Then click "Create"  Note the InstanceID and the password for later use.
