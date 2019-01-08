@@ -1,3 +1,8 @@
+## Overview
+
+- Run locally, pointing to GCP Cloud data
+- Deploy and access a number of different deployed versions using GCP Cloud
+
 ## Material UI (v0.20.0)
 
 *Do NOT use Material UI Next*
@@ -19,7 +24,7 @@ https://github.com/evandana/pmc-auction
 - React/Redux/ES6 Interactive Primer: https://slides.com/evandana/tech-playground-1/
 
 
-## RUNNING BEHIND A CORPORATE PROXY
+## Running Behind a Corporate Proxy
 
 - Test with: `echo $http_proxy`
 - Unset proxies using a method below
