@@ -35,6 +35,13 @@
     1. On the next page, Select "Node.js" as language, and "Standard" as Environment.
     1. On the next page where "Resources" and "Deploy with Google Cloud SDK" are visible, , note a message at the bottom of the screen that says "Your App Engine App has successfully been created".  Select "I'LL DO THIS LATER".
 	
+1. Enable App Engine Admin API
+
+    1. Go back to the GCP Console (https://console.cloud.google.com).
+    1. Use Console's main menu to navigate to APIs & Services under PRODUCTS category.  The APIs & Services Dashboard should be displayed.  Click on the "ENABLE APIS AND SERVICES" link.
+    1. You should see a page titled "Welcome to the new API Library".  In the search box ("Search for APIs & Services") below, type "App Engine Admin API".  App Engine Admin API should be found and a new page for it should load.
+    1. Click the blue "ENABLE" button.
+
 1. Create CloudSQL Instance and a database
 
     1. Use Console's main menu to navigate to SQL (under STORAGE category)
@@ -45,7 +52,7 @@
     1. You should see the Overview page of this instance.  Click on "DATABASES" link in the middle part of the page, and click "Create database".
     1. In the popup message box, give the database a name, for example, ahopedb, and hit "Create".  This name only needs to be unique inside this Cloud SQL instance, so any simple name works.  Do note this database name for late use.
 	
-1. Create Build Infrastructure 
+1. Create Build Infrastructure
 
     1. Go back to the GCP Console (https://console.cloud.google.com).
     1. Use Console's main menu to navigate to Cloud Build under TOOLS category (you may need to scroll down a bit), and select Triggers in the menu that pops up.
