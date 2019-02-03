@@ -53,7 +53,12 @@
     1. Then click "Create trigger".  At Step 1 "Select source", choose "GitHub", check the Consent Box and Continue.
     1. At Step 2 "Authenticate", you will be asked to sign into Github.  Provide the GitHub username (or email address) and Password to sign in.
     1. At Step 3 "Select repository", select the keep-ahope-gcp repository in the list.
-    1. At Step 4 "Trigger Settings", leave everything else at their default, but choose "cloudbuild.yml" under "Build configuration".  Click "Create trigger".
+    1. At Step 4 "Trigger Settings",
+        - choose "keep-ahope-gcp-trigger" as the Name,
+        - choose "develop" as Branch (this might change in the future)
+        - choose "cloudbuild.yml" under "Build configuration",
+        - leave everything else at their default,
+    1. Click "Create trigger".
     1. On the next page, you should see a trigger has been created and you will be able to click on "Run trigger" click and choose a GIT branch in the drop-down list to build that branch.
     1. A success build will be deployed as the last step of the process.  Therefore, certain deployment permissions need to be granted to the service account used to run the build process.  In order to do so, perform the following steps:
         1. Use Console's main menu to navigate to IAM & admin (under PRODUCTS category), or click [here](https://console.cloud.google.com/iam-admin/iam).
