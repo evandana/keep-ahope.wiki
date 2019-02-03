@@ -54,7 +54,14 @@
     1. At Step 2 "Authenticate", you will be asked to sign into Github.  Provide the GitHub username (or email address) and Password to sign in.
     1. At Step 3 "Select repository", select the keep-ahope-gcp repository in the list.
     1. At Step 4 "Trigger Settings", leave everything else at their default, but choose "cloudbuild.yml" under "Build configuration".  Click "Create trigger".
-    1. On the next page, you should see a trigger has been created and you can click on "Run trigger" click and choose a GIT branch in the drop-down list to build that branch.
+    1. On the next page, you should see a trigger has been created and you will be able to click on "Run trigger" click and choose a GIT branch in the drop-down list to build that branch.
+    1. A success build will be deployed as the last step of the process.  Therefore, certain deployment permissions need to be granted to the service account used to run the build process.  In order to do so, perform the following steps:
+        1. Use Console's main menu to navigate to IAM & admin (under PRODUCTS category).
+        1. You should be on the main IAM page, where "Permissions for project" are displayed and all service accounts are listed.  If not, click the IAM menu item on the left hand side.
+        1. Find the service account that ends with "@cloudbuild.gserviceaccount.com".  This is the service account used to build and deploy.
+        1. Use the edit icon (pencil) on the far right end to edit the permissions of this service account.
+        1. Click "ADD ANOTHER ROLE" to add the following roles: "App Engine Deployer" and "App Engine Service Admin".
+        1. Click Save.
 	
 1. Prepare for Application Authentication
     1. Go back to the GCP Console and use the main menu to navigate to "API & Services" and then "OAuth consent screen".
